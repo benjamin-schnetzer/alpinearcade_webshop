@@ -1,0 +1,12 @@
+Vorbereitung:
+
+Produkt:
+- Softwareprodukt:	Videospiel
+- Funktion:		Unterhaltungssoftware
+- Zielgruppe:		Videospiel-Fans
+
+Unternehmen:
+- Unternehmensname:	Alpine Arcade
+- Standort:		Vorarlberg, Austria
+- Anzahl Mitarbeiter:	8 Mitarbeiter	
+- Geschäftsmodell:	Einmalverkauf (digital und physisch)
