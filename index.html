@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Startseite – Alpine Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Hauptinhalt springen</a>
+  <header>
+    <a class="logo" href="index.html">Alpine Arcade</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Webshop</a></li>
+		<li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <div class="hero">
+      <img src="media/berg.svg" alt="" width="120" height="60">
+      <h1>Games aus dem alpinen Raum</h1>
+      <p>Wir sind Alpine Arcade. Ein junges Indie-Studio aus dem schönen "Ländle" / Vorarlberg. 
+	  Unsere Spiele werden im Webshop sowohl für den physischen Kauf, als auch digital angeboten.</p>
+	  <p>Hierbei handelt es sich um eine Mock-Website im Rahmen der Lehrveranstaltung Daten- und Informatikrecht.</p>
+    </div>
+
+    <h2>Unsere Spiele</h2>
+    <ul class="games">
+      <li class="card">
+        <h3>Puzzle-Game</h3>
+		<figure>
+			<img src="media/spiel1.svg" width="80" height="80" alt="Symbol eines Puzzles">
+			<figcaption>Grafik: Wikimedia Design & OOUI team and other contributors, <a href="https://creativecommons.org/licenses/by/4.0/deed.en">Attribution 4.0 International</a>, via Wikimedia Commons</figcaption>
+		</figure>
+        <p>Puzzle-Spiel für Jung und Alt.</p>
+        <p><strong>9,99 €</strong></p>
+        <button type="button" data-game="Puzzle-Game">Puzzle-Game dem Warenkorb hinzufügen</button>
+      </li>
+      <li class="card">
+        <h3>Platform-Adventure</h3>
+		<figure>
+			<img src="media/spiel2.svg" width="80" height="80" alt="Symbol einer Platform">
+			<figcaption>Grafik: Delapouite, <a href="https://creativecommons.org/licenses/by/3.0/deed.en">Attribution 3.0 Unported</a>, via Wikimedia Commons</figcaption>
+		</figure>
+        <p>Jump'n'Run für jüngere Spieler.</p>
+        <p><strong>14,99 €</strong></p>
+        <button type="button" data-game="Platform-Adventure">Platform-Adventure dem Warenkorb hinzufügen</button>
+      </li>
+      <li class="card">
+        <h3>Shooting-Quest</h3>
+		<figure>
+			<img src="media/spiel3.svg" width="80" height="80" alt="Symbol einer Spielzeugpistole">
+			<figcaption>Grafik: Microsoft Corporation, <a href="https://opensource.org/license/mit">MIT Lizenz</a>, via Wikimedia Commons</figcaption>
+		</figure>
+        <p>Shooter Spiel für Erwachsene.</p>
+        <p><strong>19,99 €</strong></p>
+        <button type="button" data-game="Shooting-Quest">Shooting-Quest dem Warenkorb hinzufügen</button>
+      </li>
+    </ul>
+	
+	<h2>Hörprobe</h2>
+	<p>So hört es sich an, wenn Sie eines unserer Spiele erwerben und natürlich, wenn Sie ein Level in unserem neuen Puzzle-Game 
+	erfolgreich meistern: "ein siegreiches Glockenläuten".</p>
+	<audio controls src="media/win.wav"></audio>
+	<p>Quelle: Thisik, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0 Universal</a>, via Wikimedia Commons</p>
+	
+	<h2>Inspiration</h2>
+	<p>Hier sehen Sie einen Ausschnitt der Inspiration "Prince of Persia 1" für unser eigenes, erfolgreichen Jump'n'Runs, Platform-Adventure.</p>
+	<details>
+		<summary>Gameplay anzeigen</summary>
+		<img src="media/gameplay.gif" alt="Spielfigur springt über einen Graben und bekämpft einen Feind mit dem Schwert">
+	</details>
+	<p>Quelle: Jordan Mechner, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Attribution-ShareAlike 4.0 International</a>, via Wikimedia Commons</p>
+
+	<h2>Warenkorb</h2>
+	<p id="status" role="status">Ihr Warenkorb ist leer.</p>
+  </main>
+
+  <footer>
+    <nav aria-label="Rechtliches">
+      <ul>
+        <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+        <li><a href="urheberrecht.html">Urheberrecht und Medien</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 Alpine Arcade (kein echtes Unternehmen / Mock-Website)</p>
+  </footer>
+
+<!--Skript wurde mit KI generiert -->
+  <script>
+    const items = [];
+    const status = document.getElementById('status');
+    document.querySelectorAll('button[data-game]').forEach(b => {
+      b.addEventListener('click', () => {
+        items.push(b.dataset.game);
+        status.textContent = 'Warenkorb: ' + items.join(', ') + ' (' + items.length + ' Artikel)';
+      });
+    });
+  </script>
+  
+</body>
+</html>

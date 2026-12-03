@@ -1,4 +1,4 @@
-Vorbereitung:
+Aufgabe 0 - Vorbereitung:
 
 Produkt:
 - Softwareprodukt:	Videospiel
@@ -8,5 +8,16 @@ Produkt:
 Unternehmen:
 - Unternehmensname:	Alpine Arcade
 - Standort:		Vorarlberg, Austria
-- Anzahl Mitarbeiter:	8 Mitarbeiter	
+- Anzahl Mitarbeiter:	8 Mitarbeiter
+- Umsatz:		unter 2 Mio. €	
 - Geschäftsmodell:	Einmalverkauf (digital und physisch)
+
+Aufgabe 1 - Barrierefreiheit:
+Barrierefreiheit einbauen + WAVE Test
+Barrierefreiheit.html
+
+Aufgabe 2 - Urheberrecht:
+Medien einbauen (von Wikimedia Commons)
+Urheberrecht.html
+
+Aufgabe 3 - Marke:
