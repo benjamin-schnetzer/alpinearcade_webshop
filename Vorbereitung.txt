@@ -1,3 +1,8 @@
+KI Verwendung:
+- Das Grundgerüst der HTML's und CSS Files wurde mit Hilfe von KI's erstellt. (Hilfestellungen und Syntax)
+- Das Skript für den Warenkorb wurde von der KI generiert.
+- Das Logo wurde mit einer generativen KI und meinen Ideen generiert.
+
 Aufgabe 0 - Vorbereitung:
 
 Produkt:
@@ -21,3 +26,7 @@ Medien einbauen (von Wikimedia Commons)
 Urheberrecht.html
 
 Aufgabe 3 - Marke:
+- Name: Alpine Arcade
+- Logo: Berglogo - Alpine Arcade
+- Farbe: #1f4e79
+TMview und EUIPO keine Treffer für Alpine Arcade oder ähnliches
