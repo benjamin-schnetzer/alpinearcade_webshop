@@ -84,3 +84,9 @@ button {
   cursor: pointer;
 }
 button:hover { background: #1b4332; }
+
+/* Kontaktformular */
+label { display: block; font-weight: bold; margin-top: 1rem; }
+input, textarea { box-sizing: border-box; width: 100%; font: inherit; padding: .5rem; border: 2px solid #5b7f95; }
+input:focus-visible, textarea:focus-visible { outline: 3px solid #000000; outline-offset: 2px; }
+[aria-invalid="true"] { border-color: #b00020; }

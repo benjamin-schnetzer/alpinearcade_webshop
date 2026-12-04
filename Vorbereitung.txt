@@ -1,7 +1,7 @@
 KI Verwendung:
-- Das Grundgerüst der HTML's und CSS Files wurde mit Hilfe von KI's erstellt. (Hilfestellungen und Syntax)
-- Das Skript für den Warenkorb wurde von der KI generiert.
-- Das Logo wurde mit einer generativen KI und meinen Ideen generiert.
+- Das Grundgerüst der HTML's und CSS Files wurde mit Hilfe von KI's erstellt. (Grundaufbau und Syntax)
+- Das Skript für den Warenkorb und für das Formular auf der Kontakt Seite wurde von der KI generiert.
+- Das Logo wurde mit einer generativen KI und meinen Ideen generiert. Hierbei wurde darauf geachtet, wie es mit dem Urheberrecht und der Verwendung solcher generierter Logos steht.
 
 Aufgabe 0 - Vorbereitung:
 
@@ -36,3 +36,10 @@ Aufgabe 4 - Lizenz:
 - Rechte beim Unternehmen
 - Haftungsbeschränkungen
 
+Aufgabe 5 - Datenschutz:
+- Datenschutzerklärung
+- Kontaktformular, Analyse-Tools, Cookies
+
+Aufgabe 6 -  Gewerbe:
+- Kontaktseite
+- Impressum - GmbH mit 8 Mitarbeitern

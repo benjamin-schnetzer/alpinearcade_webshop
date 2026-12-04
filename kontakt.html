@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Alpine Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Hauptinhalt springen</a>
+  <header>
+    <a class="logo" href="index.html">Alpine Arcade</a>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Webshop</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <h1>Kontakt</h1>
+    <p>Für Anregungen, Probleme oder sonstige Anliegen bitten wir Sie uns über unser Kontaktformular zu kontaktieren. Wir werden uns schnellstmöglich um Ihr Anliegen kümmern.</p>
+    <p>E-Mail: <a href="mailto:info@alpine-arcade.example">info@alpine-arcade.example</a></p>
+
+    <h2>Kontaktformular</h2>
+	<p>Alle Felder sind Pflichtfelder.</p>
+    <form id="kontaktformular" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">E-Mail-Adresse</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="nachricht">Nachricht</label>
+      <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+
+      <p>Ihre Daten werden gemäß der <a href="datenschutz.html">Datenschutzerklärung</a> vearbeitet. Mit dem Ausfüllen und Abschicken des Formulars
+	  bestätigen Sie die Verarbeitung dieser Daten.</p>
+
+      <button type="submit">Nachricht senden</button>
+    </form>
+    <p id="formstatus" role="status"></p>
+  </main>
+
+  <footer>
+    <nav aria-label="Rechtliches">
+      <ul>
+        <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+        <li><a href="urheberrecht.html">Urheberrecht</a></li>
+        <li><a href="lizenz.html">Lizenz</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 Alpine Arcade (kein echtes Unternehmen / Mock-Website)</p>
+  </footer>
+
+  <!--Skript wurde mit KI generiert -->
+  <script>
+    const form = document.getElementById('kontaktformular');
+    const status = document.getElementById('formstatus');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const leer = [...form.querySelectorAll('[required]')].filter(f => !f.value.trim() || !f.checkValidity());
+      form.querySelectorAll('[required]').forEach(f => f.removeAttribute('aria-invalid'));
+      if (leer.length) {
+        leer.forEach(f => f.setAttribute('aria-invalid', 'true'));
+        const namen = leer.map(f => form.querySelector('label[for="' + f.id + '"]').textContent);
+        status.textContent = 'Bitte prüfen Sie folgende Felder: ' + namen.join(', ') + '.';
+        leer[0].focus();
+        return;
+      }
+      status.textContent = 'Vielen Dank! Ihre Nachricht wurde gesendet. (Mock – es wurde nichts übertragen.)';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
